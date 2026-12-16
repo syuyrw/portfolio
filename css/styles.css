@@ -370,6 +370,47 @@ main {
     align-items: center;
 }
 
+/* ========================================
+   DESIGN WORK COMPONENT
+   ======================================== */
+
+.design-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.design-card {
+    flex: 0 0 calc(50% - 15px);
+    margin: 0;
+    border: var(--hairline);
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: var(--bg-elevated);
+    transition: border-color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.design-thumb {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background-color: var(--bg);
+}
+
+.design-card figcaption {
+    padding: 20px 24px 24px;
+}
+
+.design-card h4 {
+    margin: 0;
+}
+
+.design-card p {
+    margin: 0;
+    color: var(--text-secondary);
+}
+
 .folder {
     -webkit-mask-image: url("https://unpkg.com/@tabler/icons@latest/icons/outline/folder.svg");
     mask-image: url("https://unpkg.com/@tabler/icons@latest/icons/outline/folder.svg");
@@ -441,6 +482,10 @@ footer {
 
 .grid-card:hover {
     border: 1px solid var(--accent);
+}
+
+.design-card:hover {
+    border-color: var(--accent);
 }
 
 #contact-btn:hover {
@@ -568,6 +613,11 @@ footer {
 
     #project-cards {
         gap: 30px;
+        flex-direction: column;
+    }
+
+    /* Design work: single column on mobile */
+    .design-grid {
         flex-direction: column;
     }
 
